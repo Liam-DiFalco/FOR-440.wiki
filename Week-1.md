@@ -81,7 +81,7 @@ Understand network traffic flow.
 * Type of data stored
 
 **Traffic Storage**
-* Use Richard Bijtlich” formula
+* Use "Richard Bijtlich” formula
 * Storage:
 * HD storage for one day = average network utilization in MBPS x 1 byte/8 bits x 60 seconds/minute x 60 minutes/ hour x 24 hours/day Basically 1 tb a day
 
