@@ -90,6 +90,7 @@ Understand network traffic flow.
 * Never share or directly login using root
 * Basic IT stuff
 
+**TCPDUMP**
 * Use TCPdump or Tshark instead of wireshark since wireshark GUI is heavy and slow.
 
-* Promiscuous mode - reads everything that's on a network and shows it to you, and not just what is getting sent to that one device
+* **Promiscuous mode** - reads everything that's on a network and shows it to you, and not just what is getting sent to that one device
