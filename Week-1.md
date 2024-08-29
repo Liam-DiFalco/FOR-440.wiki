@@ -82,15 +82,14 @@ Understand network traffic flow.
 
 **Traffic Storage**
 * Use Richard Bijtlich” formula
-
-**Storage:**
+* Storage:
 * HD storage for one day = average network utilization in MBPS x 1 byte/8 bits x 60 seconds/minute x 60 minutes/ hour x 24 hours/day Basically 1 tb a day
 
-Sensor recommendations:
-Limited shell access admins only
-Never share or directly login using root
-Basic IT stuff
+**Sensor recommendations:**
+* Limited shell access admins only
+* Never share or directly login using root
+* Basic IT stuff
 
-Use TCPdump or Tshark instead of wireshark since wireshark GUI is heavy and slow.
+* Use TCPdump or Tshark instead of wireshark since wireshark GUI is heavy and slow.
 
-Promiscuous mode - reads everything that's on a network and shows it to you, and not just what is getting sent to that one device
+* Promiscuous mode - reads everything that's on a network and shows it to you, and not just what is getting sent to that one device
