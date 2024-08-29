@@ -1,6 +1,6 @@
 # FOR-440 - Network Forensics and Threat Hunting
-* ### This is the github for the Network and malware forensics class.
-* ### This will contain all of my delivered Assignments, Notes and tools w/ summaries
+* This is the github for the Network and malware forensics class.
+* This will contain all of my delivered Assignments, Notes and tools w/ Summaries
 
 ***
 ### [Notes](https://github.com/Liam-DiFalco/FOR-440/wiki/Notes)
