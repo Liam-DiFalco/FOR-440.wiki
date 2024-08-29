@@ -2,7 +2,7 @@
 
 “There are only two types of companies: those that have been hacked and those that will be.” -Robert Mueller
 
-**Average steps a threat actor MAY take**
+### **Average steps a threat actor MAY take**
 
 - Initial recon - Identify exploitable vulnerabilities
 - Initial compromise - gain initial access into target
@@ -11,35 +11,35 @@
 - Internal recon - Identify target data- (Lateral Movement - Maintain presence - Escalate privileges - Internal recon(it loops))
 - Complete mission - Package and steal target data
 
-Traffic analysis and storage
-Where, what and how much?
-Traffic acquisition
-CIRTs decide what type of traffic is to be monitor
-CIRTs decide the location on the network to collect network traffic ←– First NSM sensor
+### **Traffic analysis and storage**
+**Where, what and how much?**
+**Traffic acquisition**
+- CIRTs decide what type of traffic is to be monitor
+- CIRTs decide the location on the network to collect network traffic ←– First NSM sensor
 Understand network traffic flow.
-NSM Locations
-Network security monitoring sensors
-No direct or one answer to such a question
-Traffic flow to be monitored influenced the location to install the NSM
-Goal is to identify computers and apps that might be compromised
-Even if we are dealing with encrypted traffic, we should always analyze it all. 
-These sensors are expensive, so where you put it is very important
+**NSM Locations**
+- Network security monitoring sensors
+- No direct or one answer to such a question
+- Traffic flow to be monitored influenced the location to install the NSM
+- Goal is to identify computers and apps that might be compromised
+- Even if we are dealing with encrypted traffic, we should always analyze it all. 
+- These sensors are expensive, so where you put it is very important
 
-INteresting traffic activity
-Lan to Wan
-Lan to DMZ
-WiFi to DMZ
-DMZ to Wan
-Wan to DMZ
-Wifi to WAN
+**INteresting traffic activity**
+-Lan to Wan
+-Lan to DMZ
+-WiFi to DMZ
+-DMZ to Wan
+-Wan to DMZ
+-Wifi to WAN
 
-Important of network addressing
-very important aspect when setting your NSM 
-Potential Issues
-Network blocks
-Ip addresses assigned
-Network Devices used and how they see and change IP addresses
-Address translations (Nat, Pat)
+**Importance of network addressing**
+**very important aspect when setting your NSM **
+-Potential Issues
+-Network blocks
+-Ip addresses assigned
+-Network Devices used and how they see and change IP addresses
+-Address translations (Nat, Pat)
 
 Physical Access to Traffic
 Two main options:
