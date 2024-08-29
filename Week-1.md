@@ -43,14 +43,17 @@ Understand network traffic flow.
 -Address translations (Nat, Pat)
 
 **Physical Access to Traffic**
+
 Two main options:
  * Use features provided by existing network devices
  * Add new network devices
+
 Other options:
  * Directly from the network Device (router, firewall, etc (routers today have netflow built in most of the time which can give you the metadata of a packet without the packet so you can cut out a lot of space.)
  * Client Computer
  * Server (cloud)
-- Issues:
+
+Issues:
  * Brining your own device to a network of an incident can disrupt the network and cause issues. 
 
 Option#1: Using Switches
