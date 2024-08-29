@@ -1,4 +1,4 @@
-FOR-440 - Network Forensics and Network Malware Hunting
+FOR-440 - Network Forensics and Threat Hunting
 * This is the github for the Network and malware forensics class.
 
 
