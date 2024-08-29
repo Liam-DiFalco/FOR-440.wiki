@@ -17,6 +17,7 @@
 - CIRTs decide what type of traffic is to be monitor
 - CIRTs decide the location on the network to collect network traffic ←– First NSM sensor
 Understand network traffic flow.
+
 **NSM Locations**
 - Network security monitoring sensors
 - No direct or one answer to such a question
@@ -25,7 +26,7 @@ Understand network traffic flow.
 - Even if we are dealing with encrypted traffic, we should always analyze it all. 
 - These sensors are expensive, so where you put it is very important
 
-**INteresting traffic activity**
+**Interesting traffic activity**
 -Lan to Wan
 -Lan to DMZ
 -WiFi to DMZ
