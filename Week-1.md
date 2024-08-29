@@ -2,14 +2,14 @@
 
 “There are only two types of companies: those that have been hacked and those that will be.” -Robert Mueller
 
-Average steps a threat actor MAY take
+**Average steps a threat actor MAY take**
 
-Initial recon - Identify exploitable vulnerabilities
-Initial compromise - gain initial access into target
-Establish foothold - Strengthen Position within target
-Escalate privileges - Steal valid user credentials
-Internal recon - Identify target data- (Lateral Movement - Maintain presence - Escalate privileges - Internal recon(it loops))
-Complete mission - Package and steal target data
+- Initial recon - Identify exploitable vulnerabilities
+- Initial compromise - gain initial access into target
+- Establish foothold - Strengthen Position within target
+- Escalate privileges - Steal valid user credentials
+- Internal recon - Identify target data- (Lateral Movement - Maintain presence - Escalate privileges - Internal recon(it loops))
+- Complete mission - Package and steal target data
 
 Traffic analysis and storage
 Where, what and how much?
