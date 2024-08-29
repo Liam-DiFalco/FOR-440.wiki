@@ -43,32 +43,29 @@ Understand network traffic flow.
 -Address translations (Nat, Pat)
 
 **Physical Access to Traffic**
-
-Two main options:
+**Two main options:**
  * Use features provided by existing network devices
  * Add new network devices
-
-Other options:
+**Other options:**
  * Directly from the network Device (router, firewall, etc (routers today have netflow built in most of the time which can give you the metadata of a packet without the packet so you can cut out a lot of space.)
  * Client Computer
  * Server (cloud)
-
-Issues:
+**Issues:**
  * Brining your own device to a network of an incident can disrupt the network and cause issues. 
 
-Option#1: Using Switches
+**Option#1: Using Switches**
 Enabling the switch to send copies of traffic to an unused port ←- NSM sensor plugged here
-Feature called: 
-Switched port analyzer (SPAN) - Cisco
-Port Mirroring - Dell and Juniper
-This can be used for both traffic capture but also IDS (intrusion detection systems)
+* Feature called: 
+* * Switched port analyzer (SPAN) - Cisco
+* * Port Mirroring - Dell and Juniper
+* * This can be used for both traffic capture but also IDS (intrusion detection systems)
 
-Option#2: Using Network Taps:
+**Option#2: Using Network Taps:**
 Adding a new hardware to the network
 Infrastructure called a “Network TAP”
-Device designed for just network traffic capturing.
-You can make ur own for 20$ but not as good as say like a gigamon G-TAP
-This is better than switch since it cannot be turned off by a threat actor while the switch that is compromised can be manipulated
+* Device designed for just network traffic capturing.
+* You can make your own for 20$ but not as good as say like a gigamon G-TAP
+* This is better than switch since it cannot be turned off by a threat actor while the switch that is compromised can be manipulated
 
 NSM Platform Specs…
 Large amount of hard dish space (RAID, SAN, etc)
