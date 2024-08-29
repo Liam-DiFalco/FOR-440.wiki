@@ -1,6 +1,6 @@
 **# Week 1**
 
-“There are only two types of companies: those that have been hacked and those that will be.” -Robert Mueller
+**“There are only two types of companies: those that have been hacked and those that will be.”** -Robert Mueller
 
 ### **Average steps a threat actor MAY take**
 
