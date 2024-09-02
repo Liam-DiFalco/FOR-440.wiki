@@ -47,3 +47,28 @@ Works by configuring honeypot systems to mirror production systems and they usua
 They are configured for an extensive level of logging, and often paired with other types of NIDS or HIDS.
 
 ### What is an IOC
+Any piece of information that can be used to objectively describe a host|network intrusion, expressed in a platform independent manner
+
+**OR** it is an artifact observed on a network or an Operating system that with high confidence indicated a computer intrusion. These Mainly consist of Hash values, Malicious IP's, Malicious Domain names, Host and Network Artifacts.
+
+When an IOC is taken and used in a platform-specific language or format, such as a snort rule, it becomes part of a signature. (**signatures can contain one or more IOCs**)
+
+### Types
+* **Simple:** IP address of a command and control (C2) server
+* **Complex:** Set of behaviours that indicate that a mail server is being used as a malicious SMTP relay.
+
+### IOC Classification
+**Host-based:** A piece of information that is found on a host, and objectively describes an intrusion.
+* Such as: **Registry key, File name, Text string, Process Name, Mutex, File Hash, User Account, Directory Path**, etc).
+
+**Network-Based:** A piece of information that can be captured on the network between hosts, and objectively describes and intrusion 
+* Such as: **Ip Addresses, X509 Certificate Hash, Domain names, Text strings, Communication protocols, Urls**, Etc
+
+-- Notes taken from Professor Ali's slide deck on 09/02/2024
+
+
+References:
+Applied Network Security Monitoring: Collection, Detection, and Analysis, Chris Sanders and Jason Smith.
+http://www.mandiant.com/resources/download/ioc-editor/
+https://resources.infosecinstitute.com/category/enterprise/threat-hunting/iocs-and-artifacts/threat-hunting-for-file-hashes-as-an-ioc/#gref
+https://www.sumologic.com/glossary/indicators-of-compromise/
