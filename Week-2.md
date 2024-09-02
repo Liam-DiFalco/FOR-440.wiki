@@ -29,3 +29,21 @@ The oldest form of intrusion detection, and it works by combing through data to 
 Patterns might be
 * **simple patterns** like an IP address or a text string.
 * **Complex patterns** such as a particular number of null bytes occurring after a specific string while utilizing a specific protocol.
+
+### Anomaly-based Detection
+Observing network occurrences and discerning anomalous traffic through heuristics and statistics
+
+It has the ability to recognize attack patterns that deviate from normal network behaviour
+* More powerful, but much more difficult to implement
+
+**Honeypot-based detection mechanism** is a subset of anomaly-based detection.
+
+### Honeypot-Based Detection
+
+Usually it is a system used for **educational purposes** by collecting malware and attack samples for research. but they have detection applications as well.
+
+Works by configuring honeypot systems to mirror production systems and they usually contain knwon vulnerabilities, but have no actual confidential data on them
+
+They are configured for an extensive level of logging, and often paired with other types of NIDS or HIDS.
+
+### What is an IOC
