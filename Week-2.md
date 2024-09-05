@@ -72,3 +72,75 @@ Applied Network Security Monitoring: Collection, Detection, and Analysis, Chris 
 http://www.mandiant.com/resources/download/ioc-editor/
 https://resources.infosecinstitute.com/category/enterprise/threat-hunting/iocs-and-artifacts/threat-hunting-for-file-hashes-as-an-ioc/#gref
 https://www.sumologic.com/glossary/indicators-of-compromise/
+
+
+## Zeek
+
+### What is Zeek?
+
+Formerly known as "bro"
+- Bro is a passive, open-source network traffic analyzer. it is primarily a security monitor that inspects all traffic on a link in depth for signs of suspicious activity
+- 1st line of code started in 1995 at Berkley with support of the DoE
+
+### Usage?
+
+Could be used for a variety of things
+- NSM
+- Intrustion detection
+- Networking investigation
+- DEveloping soluitions
+- Resrearch
+
+### Supported protocols
+
+Zeeks protocols support includes, but not limited too
+
+- Dhcp 
+-DNS
+- FTP
+- HTTP
+- IRC
+- POP3
+- etc
+
+The coding is called Broding
+
+
+### How it works
+
+It analyses the network that sends packets to the event engine then that sends events to the policy script interpreter which sends logs and notifications to zeek.
+
+
+### Working Details
+By deault, when zeek sees network traffic uinsg an application protocol it knows babout, it will log the details of those transactions to a file witha .log extension
+
+Gives you a mechanism to crate cusom logic
+
+### Quick Configs
+
+$PREFIX/etc/node.cfg
+- monitoring
+
+$Prefix/etc/networks.cfg
+- Configure the monitored envireoment
+
+zeekctl.cfg
+- configure the email address to receive logs and a desired log archival frequency.
+
+### Deployment
+
+Use ZeekControl
+
+#zeekctl
+[ZeekControl] > install
+[ZeekControl] > start
+
+### Where is my data
+
+Generated and stored logs will be found under $PREFIX/logs/**current**
+
+###Zeek: Conn.log
+
+The core and "netflow" of zeeks output
+It provides a unique ID for each connection. 
+THis unique identifier for each connection, similar to analyze and follow streams/traffic using Wireshark
