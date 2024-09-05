@@ -164,5 +164,9 @@ Generated and stored logs will be found under $PREFIX/logs/**current**
 ### **Zeek: Conn.log**
 
 The core and "netflow" of zeeks output
+
 It provides a unique ID for each connection. 
-THis unique identifier for each connection, similar to analyze and follow streams/traffic using Wireshark
+
+This unique identifier for each connection, similar to analyze and follow streams/traffic using Wireshark.
+
+Incredibly important for analysis and investigation.
