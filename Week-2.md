@@ -161,7 +161,7 @@ Generated and stored logs will be found under $PREFIX/logs/**current**
 * Notice.log
   * identifies specific activity that Bro recognizes as potentially interesting, odd, or bad
 
-###Zeek: Conn.log
+### **Zeek: Conn.log**
 
 The core and "netflow" of zeeks output
 It provides a unique ID for each connection. 
