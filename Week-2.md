@@ -139,6 +139,28 @@ Use ZeekControl
 
 Generated and stored logs will be found under $PREFIX/logs/**current**
 
+### Zeek logs
+
+* conn.log
+* http.log
+* dhcp.log
+* dns.log
+* ftp.log
+* kerberos.log
+* mysql.log
+* smb_files.log
+* smb_mapping.log
+* ssh.log
+* smtp.log
+* ssl.log
+
+* Weird.log
+  * Unusual/exceptional activity that can indicate malformed connections, traffic that doesnt conform to a particular protocol
+    * Context is your judge
+
+* Notice.log
+  * identifies specific activity that Bro recognizes as potentially interesting, odd, or bad
+
 ###Zeek: Conn.log
 
 The core and "netflow" of zeeks output
