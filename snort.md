@@ -1,5 +1,5 @@
 ### BUFFER OVERFLOW
-a BUFFER OVERFLOW takes advantage of overflowing the memory of a service by padding an area with garbage hex so they can drop there payload
+a **BUFFER OVERFLOW** takes advantage of overflowing the memory of a service by padding an area with garbage hex so they can drop there payload
 
 * Below is a simple snort rule to detect a simple BOF attack, you can change the hex (41 41 41 41) to whatever you wish to detect different attacks.
 
