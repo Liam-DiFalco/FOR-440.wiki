@@ -9,3 +9,4 @@ a **BUFFER OVERFLOW** takes advantage of overflowing the memory of a service by 
 BUFFER OVERFLOW ATTACK AND EXPLOIT WEB SERVER ALOT OF MALWARE USE HEX SO THIS IS SEARCHING FOR ALOT OF A PARTICULAR HEX BYTES AND THIS IS SEARCHING FOR ANYTHING BIGGER THAN 1024 BYTES
 ```
 
+To test this, we use the command ```$sudo hping3 -E exploit -d 2048 192.168.8.202 -p 80```
