@@ -1,0 +1,1 @@
+a BUFFER OVERFLOW takes advantage of overflowing the memory of a service by padding an area with garbage hex so they can drop there payload
