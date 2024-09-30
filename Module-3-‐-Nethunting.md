@@ -1,4 +1,5 @@
 ### Hunting with velociraptor
+- Velociraptor is an EDR
 
 ### Hunting Process Injection and Process Hallowing
 
