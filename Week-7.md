@@ -27,8 +27,11 @@ example:
 ![{6397CAFD-05E6-48C5-A6B8-8360F7E311A3}](https://github.com/user-attachments/assets/8ce63205-cf9d-42eb-beed-12bf84922318)
 
 ###How this works:
+
 `
 Meta: information about the file like author, description etc
+
 Strings: What strings that the rule is looking for, this is anything that the author can think of
+
 condition: What string sections (a$, b$, c$) need to be met for yara to detect the file.
 `
