@@ -42,6 +42,6 @@ example:
   * ascii = searches for only ascii text
   * wide = searches for strings that are encoded with two bytes per character
 
-** you can use many different types of strings, including filename, filesize, etc.**
+**you can use many different types of strings, including filename, filesize, etc.**
 for this class dont use filesize.
 
