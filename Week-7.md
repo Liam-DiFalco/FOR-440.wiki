@@ -26,7 +26,7 @@ IOC = Indicator of Compromise
 example:
 ![{6397CAFD-05E6-48C5-A6B8-8360F7E311A3}](https://github.com/user-attachments/assets/8ce63205-cf9d-42eb-beed-12bf84922318)
 
-###How this works:
+### How this works:
 
 
 **Meta:** information about the file like author, description etc
