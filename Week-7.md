@@ -36,7 +36,7 @@ example:
 **Strings:** What strings that the rule is looking for, this is anything that the author can think of. 
 * If you want to search for a string in a programs memory, write it in hex so it will always be correct regardless if its ascii or unicode, etc.
 * Typically done for shellcode
-* You can use ? to cover potentially changing or unknown hexadecimal values, so if an IP address changes from 10.0.0.10 to 10.0.0.20, you can put ?? for the hex representing that address
+* You can use **?** to cover potentially changing or unknown hexadecimal values, so if an IP address changes from 10.0.0.10 to 10.0.0.20, you can put **??** for the hex representing that address
 
 **condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
 
@@ -55,4 +55,17 @@ You can also look for headers of files, for example you can do:
 
 The condition uses the phrase "at" with 0 and it will look for files with the "%PDF" string at the start of a file, which indicates that it is a pdf.
 
+**PE CHARACTERISTICS in YARA**
 
+Using yara you can target features of Portable executable, like section names, number of sections, number of libraries, etc. 
+
+See Examples below:
+
+![{DCEA9BCF-8FBA-4B83-A300-9BD920BE20FD}](https://github.com/user-attachments/assets/ae44eb04-daeb-440b-868b-29ca6730a7f7)
+* This rule looks for programs that have 4 sections and section 0 says UPX which means its a packed executable
+
+![{A501BD51-7750-464F-9D23-5824BCCEF27D}](https://github.com/user-attachments/assets/ff508f16-1ee3-4f40-89d9-b478334b5a78)
+* This rule targets specific imports from specific DLLs, like DeleteFileA within kernel32.dll.
+
+![{153ED5D4-456A-4C41-9C08-80D9AF085C22}](https://github.com/user-attachments/assets/20673e57-14cf-4957-9ac4-31a80fdbcb96)
+* This rule is checking for high entropy, by going to the first byte of the file, then to the end of the file and have it calculate the entropy.
