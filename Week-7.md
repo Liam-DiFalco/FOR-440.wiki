@@ -33,7 +33,7 @@ example:
 
 **Meta:** information about the file like author, description etc
 
-**Strings:** What strings that the rule is looking for, this is anything that the author can think of
+**Strings:** What strings that the rule is looking for, this is anything that the author can think of.
 
 **condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
 
@@ -41,4 +41,7 @@ example:
   * nocase = searches for the string and will hit regardless of case
   * ascii = searches for only ascii text
   * wide = searches for strings that are encoded with two bytes per character
+
+** you can use many different types of strings, including filename, filesize, etc.**
+for this class dont use filesize.
 
