@@ -64,15 +64,23 @@ See Examples below:
 ![{DCEA9BCF-8FBA-4B83-A300-9BD920BE20FD}](https://github.com/user-attachments/assets/ae44eb04-daeb-440b-868b-29ca6730a7f7)
 * This rule looks for programs that have 4 sections and section 0 says UPX which means its a packed executable
 
+---
+
 ![{A501BD51-7750-464F-9D23-5824BCCEF27D}](https://github.com/user-attachments/assets/ff508f16-1ee3-4f40-89d9-b478334b5a78)
 * This rule targets specific imports from specific DLLs, like DeleteFileA within kernel32.dll.
+
+---
 
 ![{153ED5D4-456A-4C41-9C08-80D9AF085C22}](https://github.com/user-attachments/assets/20673e57-14cf-4957-9ac4-31a80fdbcb96)
 * This rule is checking for high entropy, by going to the first byte of the file, then to the end of the file and have it calculate the entropy.
 * you can calculate the entropy of a file by replacing 0, filesize, to whatever byte a section starts and whatever byte the section ends. 
 
+---
+
 ![{2A556719-2A18-481E-9AD8-15BE15EF45F6}](https://github.com/user-attachments/assets/09830b4b-bb04-41d3-9137-8250ca01838a)
 * imphash whatever idk
+
+---
 
 ![{94C38EE9-513A-4469-862D-D64E00C77690}](https://github.com/user-attachments/assets/28a3cb94-5371-4d87-857f-2d05054b31f8)
 * **DO NOT DO THIS, LOOKING FOR HASH IS WORTHLESS AND RECCOMENDED BY INDUSTRRY PROFESSIONALS TO NOT USE.**
