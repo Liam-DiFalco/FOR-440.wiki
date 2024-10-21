@@ -37,3 +37,8 @@ example:
 
 **condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
 
+**Additional flags for strings:** 
+  * nocase = searches for the string and will hit regardless of case
+  * ascii = searches for only ascii text
+  * wide = searches for strings that are encoded with two bytes per character
+
