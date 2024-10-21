@@ -1,3 +1,4 @@
+### IOC
 IOC = Indicator of Compromise
 
 * Specific crieteria that can be used to distinguish whether or not a machine is compromised
@@ -11,3 +12,15 @@ IOC = Indicator of Compromise
   * Process/Service Info
   * DNS QUeries
   * Files Dropped
+
+### Yara - Scanner Rules
+* Platofrms = Windows, Linux and MAC
+* Extendible via python
+* cons
+  * Limited to scanning Executables or processes
+
+* Running Yara
+  * yara {OPTIONS} RULES_FILE TARGET
+  * TARGET can be file, folder or running process
+example:
+![{6397CAFD-05E6-48C5-A6B8-8360F7E311A3}](https://github.com/user-attachments/assets/8ce63205-cf9d-42eb-beed-12bf84922318)
