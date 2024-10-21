@@ -36,6 +36,7 @@ example:
 **Strings:** What strings that the rule is looking for, this is anything that the author can think of. 
 * If you want to search for a string in a programs memory, write it in hex so it will always be correct regardless if its ascii or unicode, etc.
 * Typically done for shellcode
+* You can use ? to cover potentially changing or unknown hexadecimal values, so if an IP address changes from 10.0.0.10 to 10.0.0.20, you can put ?? for the hex representing that address
 
 **condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
 
