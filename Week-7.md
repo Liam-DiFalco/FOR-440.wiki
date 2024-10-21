@@ -33,7 +33,9 @@ example:
 
 **Meta:** information about the file like author, description etc
 
-**Strings:** What strings that the rule is looking for, this is anything that the author can think of.
+**Strings:** What strings that the rule is looking for, this is anything that the author can think of. 
+* If you want to search for a string in a programs memory, write it in hex so it will always be correct regardless if its ascii or unicode, etc.
+* Typically done for shellcode
 
 **condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
 
@@ -41,6 +43,7 @@ example:
   * nocase = searches for the string and will hit regardless of case
   * ascii = searches for only ascii text
   * wide = searches for strings that are encoded with two bytes per character
+  * xor = searches for all byte sequences that match any 1-byte key XOR encoded versions of a string.
 
 **you can use many different types of strings, including filename, filesize, etc.**
 for this class dont use filesize.
@@ -50,4 +53,5 @@ You can also look for headers of files, for example you can do:
 ![{6672F0B5-39AF-4157-A9FC-E7B12BB966E1}](https://github.com/user-attachments/assets/22812e50-45f2-4ebe-b168-86d80221d322)
 
 The condition uses the phrase "at" with 0 and it will look for files with the "%PDF" string at the start of a file, which indicates that it is a pdf.
+
 
