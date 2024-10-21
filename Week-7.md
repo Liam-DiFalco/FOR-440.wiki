@@ -28,10 +28,10 @@ example:
 
 ###How this works:
 
-`
-Meta: information about the file like author, description etc
 
-Strings: What strings that the rule is looking for, this is anything that the author can think of
+**Meta:** information about the file like author, description etc
 
-condition: What string sections (a$, b$, c$) need to be met for yara to detect the file.
-`
+**Strings:** What strings that the rule is looking for, this is anything that the author can think of
+
+**condition:** What string sections (a$, b$, c$) need to be met for yara to detect the file.
+
