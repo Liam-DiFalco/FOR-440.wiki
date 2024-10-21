@@ -69,3 +69,10 @@ See Examples below:
 
 ![{153ED5D4-456A-4C41-9C08-80D9AF085C22}](https://github.com/user-attachments/assets/20673e57-14cf-4957-9ac4-31a80fdbcb96)
 * This rule is checking for high entropy, by going to the first byte of the file, then to the end of the file and have it calculate the entropy.
+* you can calculate the entropy of a file by replacing 0, filesize, to whatever byte a section starts and whatever byte the section ends. 
+
+![{2A556719-2A18-481E-9AD8-15BE15EF45F6}](https://github.com/user-attachments/assets/09830b4b-bb04-41d3-9137-8250ca01838a)
+* imphash whatever idk
+
+![{94C38EE9-513A-4469-862D-D64E00C77690}](https://github.com/user-attachments/assets/28a3cb94-5371-4d87-857f-2d05054b31f8)
+* **DO NOT DO THIS, LOOKING FOR HASH IS WORTHLESS AND RECCOMENDED BY INDUSTRRY PROFESSIONALS TO NOT USE.
