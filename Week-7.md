@@ -24,6 +24,8 @@ IOC = Indicator of Compromise
   * TARGET can be file, folder or running process
 
 example:
+
+
 ![{6397CAFD-05E6-48C5-A6B8-8360F7E311A3}](https://github.com/user-attachments/assets/8ce63205-cf9d-42eb-beed-12bf84922318)
 
 ### How this works:
