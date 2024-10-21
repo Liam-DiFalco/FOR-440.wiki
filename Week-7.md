@@ -45,3 +45,9 @@ example:
 **you can use many different types of strings, including filename, filesize, etc.**
 for this class dont use filesize.
 
+You can also look for headers of files, for example you can do:
+
+![{6672F0B5-39AF-4157-A9FC-E7B12BB966E1}](https://github.com/user-attachments/assets/22812e50-45f2-4ebe-b168-86d80221d322)
+
+The condition uses the phrase "at" with 0 and it will look for files with the "%PDF" string at the start of a file, which indicates that it is a pdf.
+
